@@ -120,6 +120,8 @@ GitHub: [dhanush8545](https://github.com/dhanush8545)
 Made with ❤️ to preserve and promote Indian heritage.
 
 ## 📸 Screenshots
+### Explore Heritage
+![Explore Heritage](screenshots/explore.webp)
 
 ### Home Page
 ![Heritage Learning Hub Home Page](screenshots/home.webp)

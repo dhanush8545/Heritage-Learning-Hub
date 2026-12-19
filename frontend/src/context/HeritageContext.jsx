@@ -3,7 +3,7 @@ import axios from 'axios'
 
 const HeritageContext = createContext()
 
-const API_URL = 'http://localhost:5000/api/heritage'
+const API_URL = 'https://heritage-learning-hub-eu21.onrender.com/api/heritage'
 
 // Get Admin authentication token
 const getAuthConfig = () => {

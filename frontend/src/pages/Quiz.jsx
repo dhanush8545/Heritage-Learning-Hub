@@ -83,7 +83,7 @@ function Quiz() {
       setSaveError('')
 
       await axios.post(
-        'http://localhost:5000/api/quiz',
+        'https://heritage-learning-hub-eu21.onrender.com/api/quiz',
         {
           score: calculateScore(),
           totalQuestions: questions.length

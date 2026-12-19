@@ -14,7 +14,7 @@ import {
 import { useHeritage } from '../context/HeritageContext'
 import './HeritageDetails.css'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://heritage-learning-hub-eu21.onrender.com/api'
 
 const heritageData = [
   {
